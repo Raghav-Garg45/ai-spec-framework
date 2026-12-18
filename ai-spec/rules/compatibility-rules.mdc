@@ -1,0 +1,6 @@
+---
+description: Compatibility and regression prevention
+alwaysApply: true
+---
+
+Inspect affected code and callers before editing. Preserve existing behavior, data formats, API contracts and configuration defaults outside the request. Check old inputs and error paths. If a required new behavior exceeds scope, explain the impact and resolve that decision first. Preserve pre-existing edits and stop on overlapping concurrent changes.

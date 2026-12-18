@@ -1,0 +1,6 @@
+---
+description: Naming and meaningful comments
+alwaysApply: true
+---
+
+Follow local language and domain conventions. Use simple precise names for classes, methods, variables, files and configuration keys. Prefer existing abstractions. Comment the reason for non-obvious validation, ordering, fallback and edge cases. Document public contracts in the project's style. Correct stale comments. Avoid unrelated renaming, formatting or cleanup.

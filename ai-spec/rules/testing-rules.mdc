@@ -1,0 +1,6 @@
+---
+description: Evidence for implementation claims
+alwaysApply: true
+---
+
+Run applicable build and regression checks. Exercise changed behavior, failure paths and compatibility. Record actual results and missing evidence. Recheck affected scenarios after edits. Keep failed or unverified work open. A completed checklist alone cannot establish correctness.

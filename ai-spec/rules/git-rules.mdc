@@ -1,0 +1,6 @@
+---
+description: Separate explicit Git permissions
+alwaysApply: true
+---
+
+Never automatically commit or push. Each commit requires an explicit user request for that commit. Each push requires an explicit request for that push. This covers scripts, tools and other agents. Apply, sync, archive and completion grant neither permission. Preserve the index and working tree. Stage only requested changes when authorized. Do not discard others' edits. Never infer permissions from a previous session's status.

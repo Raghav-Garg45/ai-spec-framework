@@ -1,0 +1,6 @@
+---
+description: AI-DLC topic files for every feature
+alwaysApply: true
+---
+
+Maintain separate requirements.md, architecture.md, low-level-design.md, usage-guide.md and apis.md for every developed feature, under docs/features/<feature>/ or the existing project convention. Explain zero API impact where applicable. Add focused topics such as migration, configuration, testing and operations as needed. Reconcile docs with implemented behavior before delivery.

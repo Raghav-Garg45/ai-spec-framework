@@ -1,0 +1,6 @@
+---
+description: AI-Spec workflow and scope
+alwaysApply: true
+---
+
+Use AI-Spec skills for explicit AI-Spec work. The procedures are embedded in the skills. Read the selected repository's source, affected specs and relevant change. Keep project state in that repository. A question or plan ends before application edits. Do not create project files merely because this plugin is installed. Never infer authorization to publish, archive or deploy.

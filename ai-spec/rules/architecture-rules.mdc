@@ -1,0 +1,6 @@
+---
+description: Design grounded in the repository
+alwaysApply: true
+---
+
+Trace the actual entry point, service boundaries, persistence and consumers. Distinguish observed symbols from proposed ones. Reuse domain types and established interfaces. Document affected state transitions, failure handling and transaction boundaries when relevant. Keep internal details in design documents and observable behavior in specs.

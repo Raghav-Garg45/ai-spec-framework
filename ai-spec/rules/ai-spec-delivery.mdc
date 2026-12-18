@@ -1,0 +1,6 @@
+---
+description: Exact patches and example flows
+alwaysApply: true
+---
+
+For every code change capture the original affected contents before editing. Supply the exact unified diff inline or as a linked patch, including new and removed files, excluding unrelated edits and redacting secrets with disclosure. Explain each changed file and why, walk through a concrete input, decisions and outcome, include a relevant failure example, list documentation and report checks and remaining limitations.
