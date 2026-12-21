@@ -1,0 +1,8 @@
+{
+  "name": "ai-spec",
+  "version": "1.0.0",
+  "description": "Specification-driven planning, implementation, review, documentation and change history in Cursor.",
+  "license": "MIT",
+  "skills": "./ai-spec/skills/",
+  "rules": "./ai-spec/rules/"
+}
